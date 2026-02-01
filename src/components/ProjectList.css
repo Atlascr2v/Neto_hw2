@@ -1,0 +1,11 @@
+.project-list-wrapper {
+  column-count: 3;
+  column-gap: 15px;
+}
+
+.project-list-image {
+  width: 100%;
+  margin-bottom: 15px;
+  display: block;
+  break-inside: avoid;
+}
