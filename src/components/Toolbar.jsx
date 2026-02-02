@@ -5,10 +5,7 @@ function Toolbar({ filters, selected, onSelectFilter }) {
       {filters.map((filterItem, index) => (
         <button
           key={index}
-          //special style for active button
-          className={
-            `toolbar-btn ${index === selected ? "toolbar-btn-active" : ""}`
-          }
+          className={"toolbar-btn"}
           onClick={() => handleFilterChange(index)}
         >
           {filterItem}
